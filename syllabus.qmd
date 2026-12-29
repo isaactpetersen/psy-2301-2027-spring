@@ -361,7 +361,7 @@ There are many course resources available to help you succeed in the class, incl
 - TA office hours
 - instructor office hours
 - [peer study groups](#sec-requests)
-- Tutor Iowa: https://tutor.uiowa.edu
+- Tutor Iowa: <https://tutor.uiowa.edu>
 
 # Drop Deadline for this Course {#sec-dropDeadline}
 
