@@ -439,7 +439,7 @@ The distribution, sharing, sale, or posting of recordings on the internet (inclu
 
 We have a centralized location to keep track of requests, forms, etc., so we can make sure we meet your needs.
 Course requests include, for instance, requests to join a peer study group, setting up a time to review your exam, requesting accommodations, etc.
-Please submit course requests (e.g., to join a peer study group) here: <mark>[UPDATE LINK!]</mark> <https://uiowa.qualtrics.com/jfe/form/SV_1HUyg6ZaR4CcjWu>.
+Please submit course requests (e.g., to join a peer study group) here: <https://uiowa.qualtrics.com/jfe/form/SV_6ysdyvgOxRfPPoy>.
 If you have accessibility accommodations from Student Disability Services (SDS), please submit your SDS accommodations letters at this link.
 
 # Where to Get Academic Support for This Course {#sec-academic-support}
