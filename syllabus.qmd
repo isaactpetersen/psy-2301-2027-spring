@@ -52,38 +52,38 @@ The day and time of the discussion section differ by section:
 
 | Section | Day/Time              | Teaching Assistant |
 |:--------|:----------------------|:-------------------|
-| A01     | Monday 3:30–4:20      | Olivia Adamson     |
-| A02     | Monday 4:30–5:20      | Olivia Adamson     |
-| A03     | Tuesday 8:30–9:20     | James Lopez        |
-| A04     | Tuesday 12:30–1:20    | Gonzalo Quinones   |
-| A05     | Tuesday 1:30–2:20     | James Lopez        |
-| A06     | Wednesday 2:30–3:20   | Gonzalo Quinones   |
-| A07     | Wednesday 3:30–4:20   | Gonzalo Quinones   |
-| A08     | Thursday 9:30–10:20   | Olivia Adamson     |
-| A09     | Thursday 10:30–11:20  | Olivia Adamson     |
-| A10     | Friday 1:30–2:20      | Gonzalo Quinones   |
+| A01     | Monday 3:30–4:20      | NAME               |
+| A02     | Monday 4:30–5:20      | NAME               |
+| A03     | Tuesday 1:30–2:20     | NAME               |
+| A04     | Tuesday 2:30–3:20     | NAME               |
+| A05     | Tuesday 3:30–4:20     | NAME               |
+| A06     | Wednesday 12:30–1:20  | NAME               |
+| A07     | Wednesday 1:30–2:20   | NAME               |
+| A08     | Thursday 8:30–9:20    | NAME               |
+| A09     | Thursday 9:30–10:20   | NAME               |
+| A10     | Friday 10:30–11:20    | NAME               |
 
 # Graduate Teaching Assistants {#sec-TAs}
 
 The class has three graduate teaching assistants (TAs).
 
-Gonzalo Quinones\
-Office: 364 Psychological and Brain Sciences Building (PBSB)\
-Sections: A04, A06, A07, A10\
-Student drop-in hours: Tuesday 10:00–12:00 and Wednesday 9:00–10:00\
-E-mail: [gonzalo-quinones@uiowa.edu](mailto:gonzalo-quinones@uiowa.edu)
+Zachary Demko\
+Office: 109 Spence Laboratories of Psychology (SLP)\
+Sections: A??, A??, A??, A??\
+Student drop-in hours: ??\
+E-mail: [zachary-demko@uiowa.edu](zachary-demko@uiowa.edu)
 
-Olivia Adamson\
-Office: 364 Psychological and Brain Sciences Building (PBSB)\
-Sections: A01, A02, A08, A09\
-Student drop-in hours: Monday 12:00–2:00 (in-person and/or by zoom) and Thursday 8–9am (over zoom)\
-E-mail: [olivia-adamson@uiowa.edu](mailto:olivia-adamson@uiowa.edu)
+Nour Kanaan\
+Office: 119 Spence Laboratories of Psychology (SLP)\
+Sections: A??, A??, A??, A??\
+Student drop-in hours: ??\
+E-mail: [nour-kanaan@uiowa.edu](mailto:nour-kanaan@uiowa.edu)
 
-James Lopez\
-Office: 364 Psychological and Brain Sciences Building (PBSB)\
-Sections: A03, A05\
-Student drop-in hours: Monday 9:00–10:30\
-E-mail: [james-lopez@uiowa.edu](mailto:james-lopez@uiowa.edu)
+Marilyn Tadros\
+Office: ??? Psychological and Brain Sciences Building (PBSB)\
+Sections: A??, A??\
+Student drop-in hours: ??\
+E-mail: [marilyn-steinbach@uiowa.edu](mailto:marilyn-steinbach@uiowa.edu)
 
 # Departmental Resources {#sec-deptResources}
 
@@ -111,12 +111,12 @@ It has three areas of emphasis:
 This course will provide an introduction to (a) major theoretical models and research methods in scientific clinical psychology; (b) several psychological problems that are particularly relevant to college students (depression, anxiety, and alcohol abuse); (c) the general principles underlying the construction, administration, and interpretation of evidence-based clinical assessments; and (d) empirically supported approaches to psychological intervention.
 *You are urged to reconsider your decision to take this class if you are reluctant to examine these topics in a scientific manner.*
 
-Note: Some topics and movies will deal with sensitive or controversial issues such as alcohol problems, depression, anxiety, abuse, sexual assault, eating disorders, and suicide.
+Note: Some topics and movies will deal with sensitive issues such as depression, anxiety, suicide, homicide, eating disorders, substance use, abuse, and sexual assault.
 
 # Learning Outcomes {#sec-learningOutcomes}
 
 Taking this course should make you a more informed consumer of claims about contemporary clinical psychology and may assist in your evaluation of clinical psychology or other related potential career goals.
-This course is not designed to provide extensive information on the nature of psychological disorders (see Abnormal Psychology course) or to provide you with the skills to assess and treat psychological problems.
+This course is not designed to provide extensive information on the nature of psychological disorders (see PSY:3380 Psychopathology course) or to provide you with the skills to assess and treat psychological problems.
 
 # Required Textbook {#sec-textbook}
 
@@ -142,9 +142,9 @@ In addition, you are expected to follow the course's policy on the use of artifi
 
 Because writing, analytical, and critical thinking skills are part of the learning outcomes of this course, all work submitted by students should be prepared by the student.
 You are training these cognitive muscles; if you go to the gym, you would not have AI lift the weights for you.
-For these reasons, AI-generated submissions are not permitted and will be treated as plagiarism.
+For these reasons, **you <u>are not permitted</u> to use AI to complete or assist with exams, quizzes, or course assignments**.
+Students may face an offense against the college's [Code of Academic Honesty](https://clas.uiowa.edu/academics/handbook/standards/academic-honesty) should it be discovered that they are using AI to complete the exams, quizzes, or course assignments.
 Learning these core foundational skills will make you a better user of AI in the future, because you will be better-positioned in the future to critically evaluate AI responses and to identify when (and the ways in which) its responses are inaccurate.
-Moreover, in many industries, use of AI is not permitted because you cannot share the company's proprietary information.
 Thus, developing strong competencies in these domains (without the use of AI) will prepare you for a competitive workplace.
 
 # Course Requirements and Policies {#sec-requirements}
@@ -152,7 +152,7 @@ Thus, developing strong competencies in these domains (without the use of AI) wi
 ## Lecture {#sec-lecture}
 
 We will meet twice weekly for lectures, at the time and location described [above](#sec-lectureTime).
-My powerpoint presentations for each lecture will be posted on [Canvas](https://uiowa.instructure.com) no later than noon the day before a lecture (though I may continue to refine the slides up until the time of lecture).
+My powerpoint presentations for each lecture will be posted on [Canvas](https://uiowa.instructure.com) the day before a lecture (though I may continue to refine the slides up until the time of lecture).
 <u>Please note:</u> powerpoint presentations are an outline of my points. 
 <u>It is your responsibility to take notes during class.</u>
 I strongly recommend bringing the powerpoint presentations to class to take notes.
@@ -166,7 +166,7 @@ Please bear in mind that extensive or complex questions may not be addressable o
 My intention is to record lectures so that you may review them.
 Recorded lectures will be posted on the "UICapture" tab in [Canvas](https://uiowa.instructure.com).
 Recordings will be available up to 48 hours after class (for Wednesday lectures) or until the Wednesday class period (for Monday lectures).
-However, <u>please do not count on recordings being available</u>, in case I accidentally forget to initiate the recording or there is a technical malfunction.
+However, <u>please do not count on recordings being available</u>, because there may be cases in which there are technical difficulties and a recording is not saved.
 The availability of lecture recordings will not be extended beyond 48 hours after lecture—the recordings are meant to help people keep up with lectures and for students to retrieve the relevant content if they missed anything during the live lecture or if they miss the lecture; they are not meant to be a study method that allows people to fall behind in class from week to week.
 If you miss something and are unable to watch the lecture recording, you can get/review notes with a peer, and then come to office hours if you have specific questions.
 
@@ -174,6 +174,7 @@ If you miss something and are unable to watch the lecture recording, you can get
 
 In addition to lecture, you also have a weekly discussion section, except during exam weeks.
 The day and time of the weekly discussion section differs based on the section, see [above](#sec-sections).
+Discussion sections will provide content that expands upon the topics being taught during the lectures and contain information that will be on exams.
 
 ## Attendance and Participation {#sec-attendanceParticipation}
 
@@ -264,7 +265,7 @@ Final grades will be assigned based on the following ranges:
 | D−    | 50–52   |
 | F     | < 50%   |
 
-I round up from .5 when determining final grades.
+I round up from .5 when determining final grades, except for an A+, which requires a minimum of 99.00%.
 For example, a course percent of 79.50 would receive a B−, whereas a course percent of 79.49 would receive a C+.
 
 # Course Grades {#sec-courseGrades}
