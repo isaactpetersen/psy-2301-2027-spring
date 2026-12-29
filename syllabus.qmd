@@ -283,7 +283,7 @@ The relative contribution of each component to your final grade is as follows:
 ## Section Notes {#sec-sectionNotes}
 
 - Sections will not be held during the week of examinations.
-Therefore, sections are cancelled on the following dates: Monday 2/27 – Friday 3/3 and Monday 4/3 – Friday 4/7.
+Therefore, sections are cancelled on the following dates: Monday 3/1 – Friday 3/5 and Monday 4/5 – Friday 4/9.
 
 ## Unit One {#sec-unit1}
 
@@ -291,19 +291,19 @@ Therefore, sections are cancelled on the following dates: Monday 2/27 – Friday
 
 | Date | Topic                                                                     |
 |:-----|:--------------------------------------------------------------------------|
-| 1/16 | MLK Day (no class!)                                                       |
-| 1/18 | Introduction and Contemporary Clinical Psychology                         |
-| 1/23 | Classification and Diagnosis                                              |
+| 1/18 | MLK Day (no class!)                                                       |
+| 1/20 | Introduction and Contemporary Clinical Psychology                         |
 | 1/25 | Classification and Diagnosis                                              |
-| 1/30 | Research Methods in Clinical Psychology (content focus on sexual assault) |
+| 1/27 | Classification and Diagnosis                                              |
 | 2/1  | Research Methods in Clinical Psychology (content focus on sexual assault) |
-| 2/6  | Mood Disorders                                                            |
+| 2/3  | Research Methods in Clinical Psychology (content focus on sexual assault) |
 | 2/8  | Mood Disorders                                                            |
-| 2/13 | Mood Disorders and Suicide                                                |
-| 2/15 | Anxiety Disorders                                                         |
-| 2/20 | Anxiety Disorders                                                         |
-| 2/22 | Alcohol Use Disorders                                                     |
-| 2/27 | Examination #1 (no sections this week!)                                   |
+| 2/10 | Mood Disorders                                                            |
+| 2/15 | Mood Disorders and Suicide                                                |
+| 2/17 | Anxiety Disorders                                                         |
+| 2/22 | Anxiety Disorders                                                         |
+| 2/24 | Alcohol Use Disorders                                                     |
+| 3/1  | Examination #1 (no sections this week!)                                   |
 
 ## Unit Two {#sec-unit2}
 
@@ -311,17 +311,17 @@ Therefore, sections are cancelled on the following dates: Monday 2/27 – Friday
 
 | Date | Topic                                          |
 |:-----|:-----------------------------------------------|
-| 3/1  | Overview of Assessment and Prediction          |
-| 3/6  | Overview of Assessment and Prediction          |
-| 3/8  | Interviewing, Observation, and Self-Monitoring |
-| 3/13 | Spring Break (no class!)                       |
+| 3/3  | Overview of Assessment and Prediction          |
+| 3/8  | Overview of Assessment and Prediction          |
+| 3/10 | Interviewing, Observation, and Self-Monitoring |
 | 3/15 | Spring Break (no class!)                       |
-| 3/20 | Interviewing, Observation, and Self-Monitoring |
-| 3/22 | Intelligence Testing                           |
-| 3/27 | Intelligence Testing                           |
-| 3/29 | Personality Assessment                         |
-| 4/3  | Personality Assessment; Wrap Up                |
-| 4/5  | Examination #2 (no sections this week!)        |
+| 3/17 | Spring Break (no class!)                       |
+| 3/22 | Interviewing, Observation, and Self-Monitoring |
+| 3/24 | Intelligence Testing                           |
+| 3/29 | Intelligence Testing                           |
+| 3/31 | Personality Assessment                         |
+| 4/5  | Personality Assessment; Wrap Up                |
+| 4/7  | Examination #2 (no sections this week!)        |
 
 ## Unit Three {#sec-unit3}
 
@@ -329,14 +329,14 @@ Therefore, sections are cancelled on the following dates: Monday 2/27 – Friday
 
 | Date | Topic                                                      |
 |:-----|:-----------------------------------------------------------|
-| 4/10 | Major Approaches to Intervention                           |
 | 4/12 | Major Approaches to Intervention                           |
-| 4/17 | Cognitive-Behavioral Therapy for Panic Disorder; Transdiagnostic Treatment for Emotional Disorders |
-| 4/19 | Evaluation of Interventions                                |
-| 4/24 | Evidence-Based Treatments; Influences on Treatment Outcome |
-| 4/26 | Dissemination of Evidence-Based Treatments                 |
-| 5/1  | Intervention Controversies                                 |
-| 5/3  | Wrap-Up                                                    |
+| 4/14 | Major Approaches to Intervention                           |
+| 4/19 | Cognitive-Behavioral Therapy for Panic Disorder; Transdiagnostic Treatment for Emotional Disorders |
+| 4/21 | Evaluation of Interventions                                |
+| 4/26 | Evidence-Based Treatments; Influences on Treatment Outcome |
+| 4/28 | Dissemination of Evidence-Based Treatments                 |
+| 5/3  | Intervention Controversies                                 |
+| 5/5  | Wrap-Up                                                    |
 
 # Date and Time of the Final Exam {#sec-finalExam}
 
